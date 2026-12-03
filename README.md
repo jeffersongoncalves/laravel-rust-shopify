@@ -2,6 +2,10 @@
 
 # Laravel Rust Shopify
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-shopify?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-shopify/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-shopify/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-shopify/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-shopify?style=flat-square)](LICENSE.md)
+
 Shopify Admin API client (REST + GraphQL) for [Laravel for Rust](https://laravel.com/rust), built on the framework's HTTP client — so `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-shopify](https://github.com/jeffersongoncalves/laravel-shopify).
