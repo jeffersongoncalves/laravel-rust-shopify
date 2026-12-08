@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-shopify](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-shopify = "0.2"
+jeffersongoncalves-laravel-rust-shopify = "0.2"
 ```
 
 ```rust

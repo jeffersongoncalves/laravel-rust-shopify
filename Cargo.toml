@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-shopify"
+name = "jeffersongoncalves-laravel-rust-shopify"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,6 +8,9 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-shopify"
 keywords = ["laravel", "shopify", "ecommerce", "api-client"]
 categories = ["api-bindings"]
+
+[lib]
+name = "laravel_rust_shopify"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
