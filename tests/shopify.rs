@@ -102,8 +102,7 @@ async fn maps_validation_and_graphql_errors() {
 
 #[tokio::test]
 async fn provider_reads_the_environment() {
-    let mut env = Env::default();
-    env.set(vec![
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![
         ("SHOPIFY_SHOP_DOMAIN".into(), "acme".into()),
         ("SHOPIFY_API_VERSION".into(), "2025-01".into()),
     ]);
